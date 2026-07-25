@@ -1,0 +1,77 @@
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+}
+
+.sectionTitle {
+  font-size: var(--fs-section-heading);
+  letter-spacing: -0.02em;
+}
+
+.caseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.caseCard {
+  padding: var(--space-7);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+}
+
+.caseIndustry {
+  display: inline-block;
+  font-size: var(--fs-xsmall);
+  font-weight: var(--fw-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-5);
+}
+
+.caseMetric {
+  font-size: 2.75rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: -0.02em;
+}
+
+.caseMetricLabel {
+  font-size: var(--fs-small);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-5);
+}
+
+.caseSummary {
+  font-size: var(--fs-small);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--space-5);
+}
+
+.caseCompany {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .caseGrid, .testimonialGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 600px) {
+  .caseGrid, .testimonialGrid { grid-template-columns: 1fr; }
+}

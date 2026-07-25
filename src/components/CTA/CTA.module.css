@@ -1,0 +1,44 @@
+.ctaSection {
+  position: relative;
+  overflow: hidden;
+  background-image:
+    radial-gradient(ellipse 80% 70% at 50% 0%, rgba(var(--color-primary-rgb), 0.4), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 15% 100%, rgba(124, 58, 237, 0.22), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 100%, rgba(var(--color-primary-rgb), 0.18), transparent 70%);
+  background-repeat: no-repeat;
+}
+
+.wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+}
+
+.title {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  max-width: 20ch;
+}
+
+.description {
+  position: relative;
+  z-index: 1;
+  margin-top: var(--space-4);
+  font-size: var(--fs-subheading);
+  color: rgba(255, 255, 255, 0.65);
+  max-width: 46ch;
+}
+
+.actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-7);
+  flex-wrap: wrap;
+  justify-content: center;
+}

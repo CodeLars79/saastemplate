@@ -1,0 +1,76 @@
+.benefitGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+}
+
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+}
+
+.sectionTitle {
+  font-size: var(--fs-section-heading);
+  letter-spacing: -0.02em;
+}
+
+.processList {
+  display: flex;
+  flex-direction: column;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.processItem {
+  display: flex;
+  gap: var(--space-5);
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.processItem:last-child {
+  border-bottom: none;
+}
+
+.processNumber {
+  font-size: var(--fs-subheading);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  opacity: 0.5;
+  flex-shrink: 0;
+  width: 48px;
+}
+
+.processTitle {
+  font-size: 1.0625rem;
+  margin-bottom: var(--space-2);
+}
+
+.processDescription {
+  font-size: var(--fs-small);
+  color: var(--color-text-secondary);
+  line-height: var(--lh-relaxed);
+}
+
+.jobList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+@media (max-width: 900px) {
+  .benefitGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .benefitGrid { grid-template-columns: 1fr; }
+  .processItem { gap: var(--space-3); }
+}

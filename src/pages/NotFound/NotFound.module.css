@@ -1,0 +1,38 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-block: var(--space-9);
+}
+
+.code {
+  font-size: 6rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, var(--color-primary), #7C3AED);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1;
+}
+
+.title {
+  font-size: var(--fs-heading);
+  margin-top: var(--space-5);
+  margin-bottom: var(--space-4);
+}
+
+.description {
+  font-size: var(--fs-body);
+  color: var(--color-text-secondary);
+  max-width: 44ch;
+  margin-bottom: var(--space-7);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  justify-content: center;
+}

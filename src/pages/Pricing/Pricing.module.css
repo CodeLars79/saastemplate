@@ -1,0 +1,60 @@
+.billingToggle {
+  display: inline-flex;
+  padding: 4px;
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-full);
+  margin-top: var(--space-6);
+}
+
+.toggleBtn {
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.toggleActive {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-xs);
+}
+
+.savePill {
+  font-size: 10px;
+  font-weight: var(--fw-semibold);
+  color: var(--color-success);
+  background-color: rgba(16, 185, 129, 0.12);
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: var(--space-7);
+}
+
+.sectionTitle {
+  font-size: var(--fs-section-heading);
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 900px) {
+  .pricingGrid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+}

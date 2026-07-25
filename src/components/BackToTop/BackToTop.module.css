@@ -1,0 +1,21 @@
+.button {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  z-index: var(--z-nav);
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--color-text);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 600px) {
+  .button {
+    bottom: var(--space-4);
+    right: var(--space-4);
+  }
+}

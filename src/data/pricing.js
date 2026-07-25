@@ -1,0 +1,63 @@
+export const pricingPlans = [
+  {
+    name: 'Starter',
+    description: 'For individuals and small projects just getting started.',
+    monthlyPrice: 0,
+    yearlyPrice: 0,
+    cta: 'Start for free',
+    popular: false,
+    features: [
+      'Up to 3 team members',
+      '1 project workspace',
+      'Community support',
+      '10,000 API requests / mo',
+      'Basic analytics',
+    ],
+  },
+  {
+    name: 'Professional',
+    description: 'For growing teams that need more power and control.',
+    monthlyPrice: 49,
+    yearlyPrice: 39,
+    cta: 'Start free trial',
+    popular: true,
+    features: [
+      'Up to 20 team members',
+      'Unlimited project workspaces',
+      'Priority email support',
+      '250,000 API requests / mo',
+      'Advanced analytics & exports',
+      'Custom integrations',
+      'Role-based access control',
+    ],
+  },
+  {
+    name: 'Enterprise',
+    description: 'For organizations with advanced security and scale needs.',
+    monthlyPrice: null,
+    yearlyPrice: null,
+    cta: 'Contact sales',
+    popular: false,
+    features: [
+      'Unlimited team members',
+      'Unlimited workspaces',
+      'Dedicated success manager',
+      'Unlimited API requests',
+      'SSO, SAML & audit logs',
+      'Custom SLA & uptime guarantee',
+      'On-premise deployment option',
+    ],
+  },
+];
+
+export const comparisonRows = [
+  { feature: 'Team members', starter: '3', professional: '20', enterprise: 'Unlimited' },
+  { feature: 'Project workspaces', starter: '1', professional: 'Unlimited', enterprise: 'Unlimited' },
+  { feature: 'API requests / month', starter: '10,000', professional: '250,000', enterprise: 'Unlimited' },
+  { feature: 'Analytics', starter: 'Basic', professional: 'Advanced', enterprise: 'Advanced + custom' },
+  { feature: 'Support', starter: 'Community', professional: 'Priority email', enterprise: 'Dedicated manager' },
+  { feature: 'SSO / SAML', starter: false, professional: false, enterprise: true },
+  { feature: 'Audit logs', starter: false, professional: true, enterprise: true },
+  { feature: 'Custom SLA', starter: false, professional: false, enterprise: true },
+  { feature: 'On-premise deployment', starter: false, professional: false, enterprise: true },
+];

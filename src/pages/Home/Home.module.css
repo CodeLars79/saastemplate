@@ -1,0 +1,261 @@
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+  max-width: 640px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+}
+
+.sectionTitle {
+  font-size: var(--fs-section-heading);
+  letter-spacing: -0.02em;
+}
+
+.sectionSubtitle {
+  font-size: var(--fs-subheading);
+  color: var(--color-text-secondary);
+  line-height: var(--lh-snug);
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  margin-bottom: var(--space-9);
+}
+
+.whyCard {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-6);
+}
+
+.whyIcon {
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, rgba(var(--color-primary-rgb), 0.12), rgba(124, 58, 237, 0.1));
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.whyCard h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-3);
+}
+
+.whyCard p {
+  font-size: var(--fs-small);
+  line-height: var(--lh-relaxed);
+  max-width: 32ch;
+}
+
+.statsWrap {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-border);
+}
+
+.showcase {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  align-items: center;
+  margin-bottom: var(--space-9);
+}
+
+.showcase:last-child {
+  margin-bottom: 0;
+}
+
+.reverse .showcaseText {
+  order: 2;
+}
+
+.showcaseTitle {
+  font-size: var(--fs-heading);
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.showcaseDescription {
+  font-size: var(--fs-body);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--space-6);
+  max-width: 44ch;
+}
+
+.showcaseMockup {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-6);
+}
+
+.mockupHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-small);
+  margin-bottom: var(--space-6);
+  color: var(--color-primary);
+}
+
+.mockupChartRow {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-2);
+  height: 140px;
+  padding: var(--space-4);
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-5);
+}
+
+.mockupBar {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(180deg, var(--color-primary), rgba(var(--color-primary-rgb), 0.35));
+}
+
+.mockupStatsRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.mockupStat {
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-xsmall);
+  color: var(--color-text-secondary);
+}
+
+.mockupStat span {
+  font-size: 1.25rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+}
+
+.phoneFrame {
+  width: 160px;
+  margin-inline: auto;
+  padding: var(--space-4) var(--space-3);
+  border-radius: 28px;
+  background-color: var(--color-surface-alt);
+  border: 6px solid var(--color-text);
+}
+
+.phoneNotch {
+  width: 40%;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-text);
+  margin: 0 auto var(--space-4);
+}
+
+.phoneRow {
+  height: 10px;
+  border-radius: 4px;
+  background-color: var(--color-border);
+  margin-bottom: var(--space-3);
+}
+
+.phoneRow:last-of-type {
+  width: 70%;
+}
+
+.phoneCardRow {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.phoneCard {
+  flex: 1;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, rgba(var(--color-primary-rgb), 0.25), rgba(124, 58, 237, 0.2));
+}
+
+.integrationGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.billingToggle {
+  display: inline-flex;
+  padding: 4px;
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-full);
+  margin-top: var(--space-2);
+}
+
+.toggleBtn {
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.toggleActive {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-xs);
+}
+
+.savePill {
+  font-size: 10px;
+  font-weight: var(--fw-semibold);
+  color: var(--color-success);
+  background-color: rgba(16, 185, 129, 0.12);
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (max-width: 1000px) {
+  .featureGrid, .whyGrid, .testimonialGrid, .pricingGrid { grid-template-columns: repeat(2, 1fr); }
+  .integrationGrid { grid-template-columns: repeat(3, 1fr); }
+  .showcase { grid-template-columns: 1fr; }
+  .reverse .showcaseText { order: 0; }
+}
+
+@media (max-width: 640px) {
+  .featureGrid, .whyGrid, .testimonialGrid, .pricingGrid, .integrationGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .featureGrid, .whyGrid, .testimonialGrid, .pricingGrid, .integrationGrid { grid-template-columns: 1fr; }
+}
